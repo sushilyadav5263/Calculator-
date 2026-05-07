@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Calculator</h1>
+
+    </header>
+    <main>
+    <div class="calculator">
+        <div class="sec-cal">
+            <div class="nav-inp">
+            <input type="text" id="display"readonly>
+            </div>
+            <div class="box">
+            <div class="nav-main">
+            <div class="main-one" style="margin-top: 100px; margin-left: 10px;">
+                <div class="one" style="background-color: rgb(244, 244, 103);"><button onclick="addValue('MC')">MC</button></div>
+                <div class="one"><button onclick="addValue('MR')">MR</button></div>
+                <div class="one"><button onclick="addValue('M+')">M+</button></div>
+                <div class="one"><button onclick="addValue('M -')">M-</button></div>
+                <div class="one" style="background-color: lightcoral;"><button onclick="addValue('C')">C</button></div>
+            </div>
+            </div>
+             <div class="nav-main" style="margin-top: 27px; margin-left: 10px;">
+            <div class="main-one">
+                <div class="one" style="background-color: white;"><button onclick="addValue('7')">7</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('8')">8</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('9')">9</button></div>
+                <div class="one"><button onclick="addValue('/')">/</button></div>
+                <div class="one"><button onclick="addValue('.')">.</button>
+            </div>
+            </div>
+             <div class="nav-main" style="margin-top: 27px; margin-left: 10px;">
+            <div class="main-one">
+                <div class="one" style="background-color: white;"><button onclick="addValue('4')">4</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('5')">5</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('6')">6</button></div>
+                <div class="one"><button onclick="addValue('*')">*</button></div>
+                <div class="one"><button onclick="addValue('%')">%</button></div>
+            </div>
+            </div>
+             <div class="nav-main" style="margin-top: 27px; margin-left: 10px;">
+            <div class="main-one">
+                <div class="one" style="background-color: white;"><button onclick="addValue('1')">1</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('2')">2</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('3')">3</button></div>
+                <div class="one"><button onclick="addValue('-')">-</button></div>
+                <div class="one"><button onclick="addValue('1/X')">1/X</button></div>
+            </div>
+            </div>
+            <div class="nav-main" style="margin-top: 27px; margin-left: 10px;">
+            <div class="main-one">
+                <div class="one" style="background-color: white;"><button onclick="addValue('0')">0</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('.')">.</button></div>
+                <div class="one" style="background-color: white;"><button onclick="addValue('+/-')">+/-</button></div>
+                <div class="one"><button onclick="addValue('+')">+</button></div>
+                <div class="one"><button onclick="addValue('=')">=</button></div>
+            </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    </main>
+    <footer>
+          <h1 style="margin-top: 30px; margin-left: 10px;">( Made By Sushil Yadav😎)</h1>
+    </footer>
+
+
+
+    <script src="first.js"></script>
+</body>
+</html>
