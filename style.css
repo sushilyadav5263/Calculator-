@@ -77,8 +77,9 @@ input{
     justify-content: center;
 }
 button{
-    
+    height: 50px;
+    width: 50px;
     border: transparent;
     background-color: transparent;
-    font-size: medium;
+    font-size: x-large;
 }
